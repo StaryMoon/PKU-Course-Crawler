@@ -1,0 +1,16 @@
+# 核心依赖。需要 Python >= 3.10（受 truststore 限制），已在 Python 3.13 实测。
+requests==2.32.4
+beautifulsoup4==4.13.4
+lxml==5.4.0
+python-dotenv==1.0.1
+python-dateutil==2.9.0.post0
+# 用系统证书库验证 course.pku.edu.cn（其证书链不完整，certifi 无法补全）。
+# truststore 要求 Python >= 3.10，这也是本项目的 Python 版本下限。
+truststore==0.10.4
+
+# 可选后备：仅在“接口登录失败、需走真实浏览器登录”时才需要（课件/作业/课堂回放
+# 都用纯 requests 跑通，无需浏览器）。代码对它做了惰性 import，缺失时会给出安装提示，
+# 不影响其它功能。需要时再手动安装：
+#   pip install playwright==1.49.1
+#   playwright install chromium
+# playwright==1.49.1

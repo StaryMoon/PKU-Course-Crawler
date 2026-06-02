@@ -1,0 +1,23 @@
+# 凭据与缓存，绝不入库
+.env
+.pku_cache/
+*.pkl
+
+# 下载产物
+downloads/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# 日志
+*.log
+
+# 编辑器 / 工具本地状态
+.claude/
+.vscode/
+.idea/
